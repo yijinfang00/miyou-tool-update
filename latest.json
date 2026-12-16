@@ -1,9 +1,9 @@
 {
-  "version": "2.0.8",
-  "date": "2026-11-06",
-  "notes": "· 修复：偶尔打开后白屏、或者某个页面打不开\n· 程序体积减半（32MB → 16MB），启动更快",
+  "version": "2.1.0",
+  "date": "2026-12-16",
+  "notes": "· 新页面「角色预告」：三个游戏正在 UP 的角色、时间线，以后的卡池可以自己排\n· 资料页新增：成就（三个游戏，可导入 UIAF / stardb-exporter）、皮肤、库存、大地图（原神 + 星铁）\n· 收支记录：读游戏里「自助查询」的原石 / 星琼 / 菲林收支（要先在游戏里打开一次）\n· 抽卡回放、抽卡星图、闪卡收藏册、那年今日、原石去向\n· 规划页：复刻间隔；星铁 / 绝区零官方推荐配装 + 和展柜对比\n· 新版界面（设置 → 外观）：开屏转盘、质感（玻璃 / 深空 / Aqua）、无边框窗口、右键转盘、快捷入口、新 logo\n· 万能搜索（Ctrl+K）、概览挂件可拖动改宽、侧栏可以整理顺序\n· 游戏内材料小窗：玩游戏时显示还缺的养成材料\n· 从小工具开游戏只弹一次管理员确认；游戏时长、今日已启动、没开游戏提醒、开机自启\n· 只能开一个：再打开会叫出已经开着的窗口\n· 新角色资料还没更新时自动用备用资料（星铁、绝区零新角色的头像和展柜）\n· 卡池和活动时间统一按北京时间算\n· 修了不少问题：再次打开卡死、关游戏后自动更新记录失败、绝区零记录更新卡住等；启动更快、内存更少",
   "url": "https://github.com/yijinfang00/miyou-tool-update/releases/latest",
-  "asset": "https://github.com/yijinfang00/miyou-tool-update/releases/download/v2.0.8/miyou-tool-v2.0.8.zip",
-  "sha256": "5a6588e3b9357d80ab65761763c1eb36e75ab63bc016573f40730122b3b39734",
-  "size": 15879203
+  "asset": "https://github.com/yijinfang00/miyou-tool-update/releases/download/v2.1.0/miyou-tool-v2.1.0.zip",
+  "sha256": "91a9deec4a444564170bdb497942f13367dccc160d0509d0c14e5f02921a2a61",
+  "size": 17974381
 }
